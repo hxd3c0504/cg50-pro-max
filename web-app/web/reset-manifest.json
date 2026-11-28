@@ -1,11 +1,11 @@
 {
-  "version": "1.3.5",
-  "releaseId": "v1.3.5-public-20261128",
+  "version": "1.3.6",
+  "releaseId": "v1.3.6-public-20261128",
   "files": [
     {
       "path": "build-info.json",
       "size": 227,
-      "sha256": "80f89da366079dcd29a2715682ec969664da13af7dc472366e4c1331cc212c8f"
+      "sha256": "519e77b366f400eca0c3b796d319e19072be616177dafe46343434a8271954f2"
     },
     {
       "path": "calculator-front.png",
@@ -35,7 +35,7 @@
     {
       "path": "cg50-features.js",
       "size": 7917,
-      "sha256": "bbbd022d5863228e8978e8aac527e3504e1c3027c47effcbddf9323012b9fb0c"
+      "sha256": "85ed7e3b56a4be0fa9baa26e049e3af46e341ff5c7c9f7d9b8666fc51e458728"
     },
     {
       "path": "cg50-update.js",
@@ -164,8 +164,8 @@
     },
     {
       "path": "index.html",
-      "size": 43471,
-      "sha256": "046184c1fa49ca8c82323eecfa7731e54ac2dd90e7afc35bafb43fa0f8638f6e"
+      "size": 43653,
+      "sha256": "ec26eb82d60f876f757fb6df6b0bdfd3d77bdd0e13a739c2a5852c9766e2c658"
     },
     {
       "path": "ipad-adapter.js",
@@ -180,7 +180,7 @@
     {
       "path": "sw.js",
       "size": 13530,
-      "sha256": "2f17df89ec1de79110dff7191b716b5be292a69165466bba2e0d8cd9758ad8c1"
+      "sha256": "f5fe50991742fb050a117f6ba53727c7507a67676bdc81df1f953e58d05e7c7b"
     },
     {
       "path": "tutorial.css",
@@ -195,7 +195,7 @@
     {
       "path": "version.json",
       "size": 278,
-      "sha256": "892d2799f1ff649957e521151fec8d7647604f484e570d61d4be14ce5dfc2476"
+      "sha256": "f284944e25ad21aa525d1cbe69ce3d5ea1865e443f9f1fc54915552e5f8fc266"
     },
     {
       "path": "wasm_exec.js",

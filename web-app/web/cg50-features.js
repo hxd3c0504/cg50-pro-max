@@ -1,4 +1,4 @@
-window.CG50Release={"app": "CG50 Pro Max", "version": "1.3.5", "releaseId": "v1.3.5-public-20261128", "graphicsAcceleration": true, "notesZh": ["丰富了教程课程"], "notesEn": ["Expanded the tutorial lessons"], "fullRefresh": true, "preserveProgress": true};
+window.CG50Release={"app": "CG50 Pro Max", "version": "1.3.6", "releaseId": "v1.3.6-public-20261128", "graphicsAcceleration": true, "notesZh": ["丰富了教程课程"], "notesEn": ["Expanded the tutorial lessons"], "fullRefresh": true, "preserveProgress": true};
 window.CG50ConnectionStatusManaged=true;
 
 (()=>{
