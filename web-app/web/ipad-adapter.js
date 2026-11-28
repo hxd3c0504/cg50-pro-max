@@ -124,7 +124,7 @@ worker.onmessage=({data:m})=>{
       canvas.width=m.width;canvas.height=m.height;
     }
     ctx.putImageData(new ImageData(
-      new Uint8ClampedArray(m.pixels),m.width,m.height),0,0);
+      new Uint8ClampedArray(m.pixels.buffer,m.pixels.byteOffset,m.pixels.byteLength),m.width,m.height),0,0);
     
 frameReady=true;lastFrameAt=performance.now();
     if(firstFrameResolve){firstFrameResolve();firstFrameResolve=null;}

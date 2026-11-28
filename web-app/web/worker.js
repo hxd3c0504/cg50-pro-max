@@ -3,7 +3,7 @@ importScripts("./wasm_exec.js");
 let running=false,paused=false,width=0,height=0,lastFrame=0;
 let lastGeneration=-1,lastError="",loops=0,lastLoop=0;
 let scheduled=false,timer=null,ticket=0,inputEpoch=0;
-let frameRequested=true,inputRefreshUntil=0;
+let frameRequested=true;
 let inputSpeed=5000000,busyWork=0,busyMillis=0,batch=50000;
 
 // Wall-time budget for idle cycles only. Busy execution is not globally capped.
@@ -26,6 +26,16 @@ function accrueClockBudget(now){
 }
 
 const held=new Map();
+// Queued typing needs the full keyboard scan interval. Guided taps are
+// acknowledged one at a time and can use the shorter isolated-tap interval.
+let tapScanSpeed=0, scanSpeed=0;
+function updateScanSpeed(){
+ const speed=held.size||!tapScanSpeed?inputSpeed:tapScanSpeed;
+ if(speed!==scanSpeed){
+  check(cg50SetInputSpeed(speed));
+  scanSpeed=speed;
+ }
+}
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 function check(x){if(x&&x.error)throw Error(x.error);return x;}
 
@@ -65,13 +75,12 @@ function release(){
 }
 function requestFrame(){
  frameRequested=true;
- inputRefreshUntil=performance.now()+500;
 }
 function frame(force=false,stats=null){
  const now=performance.now();
- if(!force&&now-lastFrame<33)return;
+ if(!force&&now-lastFrame<1000/60)return;
  const s=stats||check(cg50Stats());
- if(!force&&!frameRequested&&now>=inputRefreshUntil&&
+ if(!force&&!frameRequested&&
     s.generation===lastGeneration&&now-lastFrame<1000)return;
  const pixels=check(cg50Frame());
  lastFrame=now;lastGeneration=s.generation;frameRequested=false;
@@ -123,7 +132,7 @@ function loop(){
    if(busyMillis>=120){
     inputSpeed=Math.max(100000,Math.min(150000000,
      Math.round(busyWork*1000/busyMillis*.85)));
-    check(cg50SetInputSpeed(inputSpeed));
+    updateScanSpeed();
     postMessage({type:"input-speed",value:inputSpeed});
     busyWork=0;busyMillis=0;
    }
@@ -138,11 +147,11 @@ async function settlePracticeTap(before){
  let previous=before,scans=0,idleSamples=0;
  const deadline=performance.now()+12000;
  while(running&&!lastError&&performance.now()<deadline){
-  await sleep(16);
+  await sleep(8);
   const now=check(cg50Stats());
   const cycles=now.cycles-previous.cycles;
   if(cycles>0){
-   scans+=cycles*33/inputSpeed;
+   scans+=cycles*33/scanSpeed;
    const idleRatio=1-(now.executed-previous.executed)/cycles;
    idleSamples=scans>=7&&idleRatio>0.25?idleSamples+1:0;
    if(idleSamples>=2)return;
@@ -171,7 +180,7 @@ onmessage=({data:m})=>{
    const cached=Number(m.inputSpeed);
    inputSpeed=Number.isFinite(cached)&&cached>=100000&&cached<=150000000
     ?cached:5000000;
-   check(cg50SetInputSpeed(inputSpeed));
+   updateScanSpeed();
    inputEpoch=Number.isSafeInteger(m.epoch)?m.epoch:0;
    paused=m.visible===false;running=true;requestFrame();
    frame(true);
@@ -190,6 +199,7 @@ onmessage=({data:m})=>{
    requireRunning();
    if(m.action==="practiceKey"){
     const before=check(cg50Stats());
+    tapScanSpeed=Math.min(inputSpeed,5000000);updateScanSpeed();
     if(!cg50Tap(m.key))throw Error("Unknown key: "+m.key);
     requestFrame();schedule();
     await settlePracticeTap(before);
@@ -197,6 +207,7 @@ onmessage=({data:m})=>{
    }else if(m.action==="key"||m.action==="hold"){
     if(paused||(Number.isSafeInteger(m.epoch)&&m.epoch!==inputEpoch))
      throw Error("Input belongs to an inactive page");
+    tapScanSpeed=m.action==="key"?CLOCK_HZ:0;updateScanSpeed();
     if(m.action==="key"){
      if(!cg50Tap(m.key))throw Error("Unknown key: "+m.key);
     }else if(m.down){

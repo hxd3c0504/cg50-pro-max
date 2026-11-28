@@ -1,6 +1,6 @@
 # 网页版开发与运行
 
-此目录是基于 1.3.4 整理的公开源码版本，发布标识为 `v1.3.4-public-20261119`。公开版去除了访问统计、统计后台、管理接口及内部诊断界面。正式使用网站为 https://cg50promax.up.railway.app 。
+此目录是基于 1.3.5 整理的公开源码版本，发布标识为 `v1.3.5-public-20261128`。公开版去除了访问统计、统计后台、管理接口及内部诊断界面。正式使用网站为 https://cg50promax.up.railway.app 。
 
 ## 环境与资源
 
@@ -12,7 +12,9 @@ Git 中不保存下列构建资源。使用者须自行确认相关文件的获�
 - `web/defaults/flash_full.bin`：33554432 字节的默认固件镜像，自行提供，不自动下载。
 - `web/defaults/cg50_state.bin`：默认初始化状态，自行提供，不自动下载。
 
-请把文件放入对应位置，然后运行 `npm run assets` 进行校验。也可设置 `CG50_ASSET_DIR` 指向另一个资源目录，其中保留 `cg50.wasm`、`defaults/flash_full.bin`、`defaults/cg50_state.bin` 的相对结构。脚本只复制并校验匹配的文件，缺失或散列不符会停止，不会静默替换。
+- `web/tutorial-sine.bin`：画图课程的正弦函数练习存档，按清单提供。
+
+请把文件放入对应位置，然后运行 `npm run assets` 进行校验。也可设置 `CG50_ASSET_DIR` 指向另一个资源目录，其中保留 `cg50.wasm`、`defaults/flash_full.bin`、`defaults/cg50_state.bin`、`tutorial-sine.bin` 的相对结构。脚本只复制并校验匹配的文件，缺失或散列不符会停止，不会静默替换。
 
 此仓库的当前公开目录不包含能够精确重建已发布 WASM 的完整核心构建链；历史 Go 工程在旧提交中保留，但未确认可复现当前二进制。不要把早期核心直接当作当前版本重建。
 

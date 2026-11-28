@@ -110,7 +110,7 @@ const courses = {
  },
  "derivative": {
   "title": [
-   "怎么在 x 的位置求导",
+   "在指定 x 处求导",
    "Find the derivative at a given x"
   ],
   "question": [
@@ -120,22 +120,20 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 1 进入「计算·矩阵」。",
+     "From the main menu, press 1 to open Run-Matrix."
     ],
     "keys": [
-     "AC"
+     "1"
     ],
     "auto": true
    },
    {
     "text": [
-     "MENU → 1 进入计算。按 OPTN → F4（CALC），看新底栏。",
-     "Open MENU → 1. Press OPTN → F4 (CALC) and read the new labels."
+     "按 OPTN → F4（CALC），看新底栏。",
+     "Press OPTN → F4 (CALC) and read the new labels."
     ],
     "keys": [
-     "MENU",
-     "1",
      "OPTN",
      "F4"
     ],
@@ -173,7 +171,7 @@ const courses = {
  },
  "integral": {
   "title": [
-   "怎么输入定积分",
+   "计算定积分",
    "Enter a definite integral"
   ],
   "question": [
@@ -183,22 +181,20 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 1 进入「计算·矩阵」。",
+     "From the main menu, press 1 to open Run-Matrix."
     ],
     "keys": [
-     "AC"
+     "1"
     ],
     "auto": true
    },
    {
     "text": [
-     "进入 MENU → 1。按 OPTN → F4（CALC）→ F4（∫dx）。",
-     "Open MENU → 1, then OPTN → F4 (CALC) → F4 (∫dx)."
+     "按 OPTN → F4（CALC）→ F4（∫dx）。",
+     "OPTN → F4 (CALC) → F4 (∫dx)."
     ],
     "keys": [
-     "MENU",
-     "1",
      "OPTN",
      "F4",
      "F4"
@@ -237,7 +233,7 @@ const courses = {
  },
  "absolute": {
   "title": [
-   "怎么输入绝对值",
+   "输入绝对值",
    "Enter an absolute value"
   ],
   "question": [
@@ -247,22 +243,20 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 1 进入「计算·矩阵」。",
+     "From the main menu, press 1 to open Run-Matrix."
     ],
     "keys": [
-     "AC"
+     "1"
     ],
     "auto": true
    },
    {
     "text": [
-     "MENU → 1。按 OPTN → F6（下一页）→ F4（NUM）→ F1（Abs）。",
-     "Open MENU → 1, then OPTN → F6 (next page) → F4 (NUM) → F1 (Abs)."
+     "按 OPTN → F6（下一页）→ F4（NUM）→ F1（Abs）。",
+     "OPTN → F6 (next page) → F4 (NUM) → F1 (Abs)."
     ],
     "keys": [
-     "MENU",
-     "1",
      "OPTN",
      "F6",
      "F4",
@@ -296,7 +290,7 @@ const courses = {
  },
  "polar": {
   "title": [
-   "怎么画极坐标图（Polar）",
+   "绘制极坐标图 Polar",
    "Plot a polar graph"
   ],
   "question": [
@@ -306,23 +300,24 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 5 进入「图形」。",
+     "From the main menu, press 5 to open Graph."
     ],
     "keys": [
-     "AC"
+     "5"
     ],
     "auto": true
    },
    {
     "text": [
-     "MENU → 5 进入图形。用空白图形行，按 F3（TYPE）→ F2（r=）。",
-     "Open Graph with MENU → 5. Choose an empty graph row, then F3 (TYPE) → F2 (r=)."
+     "用空白图形行，按 F3（TYPE）→ F2（r=）。",
+     "Choose an empty graph row, then F3 (TYPE) → F2 (r=)."
     ],
     "keys": [
-     "MENU",
-     "5"
-    ]
+     "F3",
+     "F2"
+    ],
+    "auto": true
    },
    {
     "text": [
@@ -368,21 +363,10 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 2 进入「统计」。 看 List 1 第一格，练习数据会输入这里。",
+     "From the main menu, press 2 to open Statistics. Find the first cell of List 1."
     ],
     "keys": [
-     "AC"
-    ],
-    "auto": true
-   },
-   {
-    "text": [
-     "按 MENU → 2 进入统计。看 List 1 第一格，练习数据会输入这里。",
-     "Press MENU → 2 for Statistics. Find the first cell of List 1."
-    ],
-    "keys": [
-     "MENU",
      "2"
     ],
     "auto": true
@@ -432,21 +416,10 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 2 进入「统计」。 看 List 1 第一格，练习数据会输入这里。",
+     "From the main menu, press 2 to open Statistics. Find the first cell of List 1."
     ],
     "keys": [
-     "AC"
-    ],
-    "auto": true
-   },
-   {
-    "text": [
-     "按 MENU → 2 进入统计。看 List 1 第一格，练习数据会输入这里。",
-     "Press MENU → 2 for Statistics. Find the first cell of List 1."
-    ],
-    "keys": [
-     "MENU",
      "2"
     ],
     "auto": true
@@ -546,21 +519,10 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 2 进入「统计」。 看 List 1 第一格，练习数据会输入这里。",
+     "From the main menu, press 2 to open Statistics. Find the first cell of List 1."
     ],
     "keys": [
-     "AC"
-    ],
-    "auto": true
-   },
-   {
-    "text": [
-     "按 MENU → 2 进入统计。看 List 1 第一格，练习数据会输入这里。",
-     "Press MENU → 2 for Statistics. Find the first cell of List 1."
-    ],
-    "keys": [
-     "MENU",
      "2"
     ],
     "auto": true
@@ -634,21 +596,10 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 2 进入「统计」。 看 List 1 第一格，练习数据会输入这里。",
+     "From the main menu, press 2 to open Statistics. Find the first cell of List 1."
     ],
     "keys": [
-     "AC"
-    ],
-    "auto": true
-   },
-   {
-    "text": [
-     "按 MENU → 2 进入统计。看 List 1 第一格，练习数据会输入这里。",
-     "Press MENU → 2 for Statistics. Find the first cell of List 1."
-    ],
-    "keys": [
-     "MENU",
      "2"
     ],
     "auto": true
@@ -726,21 +677,10 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 2 进入「统计」。 看 List 1 第一格，练习数据会输入这里。",
+     "From the main menu, press 2 to open Statistics. Find the first cell of List 1."
     ],
     "keys": [
-     "AC"
-    ],
-    "auto": true
-   },
-   {
-    "text": [
-     "按 MENU → 2 进入统计。看 List 1 第一格，练习数据会输入这里。",
-     "Press MENU → 2 for Statistics. Find the first cell of List 1."
-    ],
-    "keys": [
-     "MENU",
      "2"
     ],
     "auto": true
@@ -839,22 +779,20 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 1 进入「计算·矩阵」。",
+     "From the main menu, press 1 to open Run-Matrix."
     ],
     "keys": [
-     "AC"
+     "1"
     ],
     "auto": true
    },
    {
     "text": [
-     "给每人编唯一号码 1 到 12。MENU → 1 → OPTN → 下一页 → PROB → RAND → Int。",
-     "Give everyone a unique ID from 1 to 12. Open MENU → 1 → OPTN → next page → PROB → RAND → Int."
+     "给每人编唯一号码 1 到 12。OPTN → 下一页 → PROB → RAND → Int。",
+     "Give everyone a unique ID from 1 to 12. OPTN → next page → PROB → RAND → Int."
     ],
     "keys": [
-     "MENU",
-     "1",
      "OPTN",
      "F6",
      "F3",
@@ -901,22 +839,20 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 1 进入「计算·矩阵」。",
+     "From the main menu, press 1 to open Run-Matrix."
     ],
     "keys": [
-     "AC"
+     "1"
     ],
     "auto": true
    },
    {
     "text": [
-     "先圈出“已知住校”的 20 人。MENU → 1，输入 12 ÷ (12+8) → EXE。",
-     "Restrict attention to the 20 boarders. Open MENU → 1 and enter 12 ÷ (12+8) → EXE."
+     "先圈出“已知住校”的 20 人。输入 12 ÷ (12+8) → EXE。",
+     "Restrict attention to the 20 boarders. Enter 12 ÷ (12+8) → EXE."
     ],
     "keys": [
-     "MENU",
-     "1",
      "1",
      "2",
      "/",
@@ -983,22 +919,20 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 1 进入「计算·矩阵」。",
+     "From the main menu, press 1 to open Run-Matrix."
     ],
     "keys": [
-     "AC"
+     "1"
     ],
     "auto": true
    },
    {
     "text": [
-     "MENU → 1 → OPTN → 下一页 → PROB → RAND → Int。输入 RanInt#(1,10,3) → EXE。",
-     "Open MENU → 1 → OPTN → next page → PROB → RAND → Int. Enter RanInt#(1,10,3) → EXE."
+     "OPTN → 下一页 → PROB → RAND → Int。输入 RanInt#(1,10,3) → EXE。",
+     "OPTN → next page → PROB → RAND → Int. Enter RanInt#(1,10,3) → EXE."
     ],
     "keys": [
-     "MENU",
-     "1",
      "OPTN",
      "F6",
      "F3",
@@ -1045,21 +979,10 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 2 进入「统计」。 看 List 1 第一格，练习数据会输入这里。",
+     "From the main menu, press 2 to open Statistics. Find the first cell of List 1."
     ],
     "keys": [
-     "AC"
-    ],
-    "auto": true
-   },
-   {
-    "text": [
-     "按 MENU → 2 进入统计。看 List 1 第一格，练习数据会输入这里。",
-     "Press MENU → 2 for Statistics. Find the first cell of List 1."
-    ],
-    "keys": [
-     "MENU",
      "2"
     ],
     "auto": true
@@ -1142,22 +1065,20 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 2 进入「统计」。",
+     "From the main menu, press 2 to open Statistics."
     ],
     "keys": [
-     "AC"
+     "2"
     ],
     "auto": true
    },
    {
     "text": [
-     "求恰好 7 次：MENU → 2 → DIST → BINM → Bpd。选变量，按 ↓ 进入第一项。",
-     "For exactly 7, open Statistics → DIST → BINM → Bpd. Choose Variable and move down to the first field."
+     "求恰好 7 次：DIST → BINM → Bpd。选变量，按 ↓ 进入第一项。",
+     "For exactly 7, open DIST → BINM → Bpd. Choose Variable and move down to the first field."
     ],
     "keys": [
-     "MENU",
-     "2",
      "F5",
      "F5",
      "F1",
@@ -1380,22 +1301,20 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 2 进入「统计」。",
+     "From the main menu, press 2 to open Statistics."
     ],
     "keys": [
-     "AC"
+     "2"
     ],
     "auto": true
    },
    {
     "text": [
-     "算 60 到 80 之间的面积：MENU → 2 → DIST → NORM → Ncd。选变量，按 ↓ 进入第一项。",
-     "For the area between 60 and 80 open Statistics → DIST → NORM → Ncd. Choose Variable and move down to the first field."
+     "算 60 到 80 之间的面积：DIST → NORM → Ncd。选变量，按 ↓ 进入第一项。",
+     "For the area between 60 and 80 open DIST → NORM → Ncd. Choose Variable and move down to the first field."
     ],
     "keys": [
-     "MENU",
-     "2",
      "F5",
      "F1",
      "F2",
@@ -1636,11 +1555,11 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 2 进入「统计」。",
+     "From the main menu, press 2 to open Statistics."
     ],
     "keys": [
-     "AC"
+     "2"
     ],
     "auto": true
    },
@@ -1650,8 +1569,6 @@ const courses = {
      "Open DIST → NORM → InvN, select Variable, move to Tail, select Right, then move down."
     ],
     "keys": [
-     "MENU",
-     "2",
      "F5",
      "F1",
      "F3",
@@ -1800,11 +1717,11 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 2 进入「统计」。",
+     "From the main menu, press 2 to open Statistics."
     ],
     "keys": [
-     "AC"
+     "2"
     ],
     "auto": true
    },
@@ -1816,12 +1733,10 @@ const courses = {
    },
    {
     "text": [
-     "MENU → 2 → DIST → NORM → Ncd。下界 0.70，上界 1×10⁹⁹，μ=0.60，σ=√(0.6×0.4÷100)，执行。",
-     "Use MENU → 2 → DIST → NORM → Ncd. Use 0.70 to 1×10⁹⁹, μ=0.60 and σ=√(0.6×0.4÷100). Execute."
+     "DIST → NORM → Ncd。下界 0.70，上界 1×10⁹⁹，μ=0.60，σ=√(0.6×0.4÷100)，执行。",
+     "DIST → NORM → Ncd. Use 0.70 to 1×10⁹⁹, μ=0.60 and σ=√(0.6×0.4÷100). Execute."
     ],
     "keys": [
-     "MENU",
-     "2",
      "F5",
      "F1",
      "F2"
@@ -1851,11 +1766,11 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 2 进入「统计」。",
+     "From the main menu, press 2 to open Statistics."
     ],
     "keys": [
-     "AC"
+     "2"
     ],
     "auto": true
    },
@@ -1865,8 +1780,6 @@ const courses = {
      "After checking random sampling and large counts, estimate support with INTR → Z → 1-PROP."
     ],
     "keys": [
-     "MENU",
-     "2",
      "F4",
      "F1",
      "F3"
@@ -2005,11 +1918,11 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 2 进入「统计」。",
+     "From the main menu, press 2 to open Statistics."
     ],
     "keys": [
-     "AC"
+     "2"
     ],
     "auto": true
    },
@@ -2019,8 +1932,6 @@ const courses = {
      "Write A−B. Open INTR → Z → 2-PROP to estimate the difference between campuses."
     ],
     "keys": [
-     "MENU",
-     "2",
      "F4",
      "F1",
      "F4"
@@ -2198,22 +2109,20 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 1 进入「计算·矩阵」。",
+     "From the main menu, press 1 to open Run-Matrix."
     ],
     "keys": [
-     "AC"
+     "1"
     ],
     "auto": true
    },
    {
     "text": [
-     "MENU → 1 → MAT/VCT。在空白 Mat A 上按 DIM，分别输入 2 行、2 列，最后再按一次 EXE 打开矩阵。",
-     "Open MENU → 1 → MAT/VCT. On empty Mat A choose DIM, enter 2 rows and 2 columns, then press EXE again to open the matrix."
+     "MAT/VCT。在空白 Mat A 上按 DIM，分别输入 2 行、2 列，最后再按一次 EXE 打开矩阵。",
+     "MAT/VCT. On empty Mat A choose DIM, enter 2 rows and 2 columns, then press EXE again to open the matrix."
     ],
     "keys": [
-     "MENU",
-     "1",
      "F3",
      "F3",
      "2",
@@ -2297,11 +2206,11 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 2 进入「统计」。",
+     "From the main menu, press 2 to open Statistics."
     ],
     "keys": [
-     "AC"
+     "2"
     ],
     "auto": true
    },
@@ -2311,8 +2220,6 @@ const courses = {
      "For one package use the population SD of 10 and open Ncd. Choose Variable and move down to the first field."
     ],
     "keys": [
-     "MENU",
-     "2",
      "F5",
      "F1",
      "F2",
@@ -2554,11 +2461,11 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 2 进入「统计」。",
+     "From the main menu, press 2 to open Statistics."
     ],
     "keys": [
-     "AC"
+     "2"
     ],
     "auto": true
    },
@@ -2568,8 +2475,6 @@ const courses = {
      "For this independent, roughly symmetric sample open INTR → t → 1-SAMPLE to estimate mean weight. Choose Variable and move down to the first field."
     ],
     "keys": [
-     "MENU",
-     "2",
      "F4",
      "F2",
      "F1",
@@ -2739,21 +2644,10 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 2 进入「统计」。 看 List 1 第一格，练习数据会输入这里。",
+     "From the main menu, press 2 to open Statistics. Find the first cell of List 1."
     ],
     "keys": [
-     "AC"
-    ],
-    "auto": true
-   },
-   {
-    "text": [
-     "按 MENU → 2 进入统计。看 List 1 第一格，练习数据会输入这里。",
-     "Press MENU → 2 for Statistics. Find the first cell of List 1."
-    ],
-    "keys": [
-     "MENU",
      "2"
     ],
     "auto": true
@@ -2867,11 +2761,11 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 2 进入「统计」。",
+     "From the main menu, press 2 to open Statistics."
     ],
     "keys": [
-     "AC"
+     "2"
     ],
     "auto": true
    },
@@ -2881,8 +2775,6 @@ const courses = {
      "Write A−B. Open INTR → t → 2-SAMPLE, select Variable and move down to C-Level."
     ],
     "keys": [
-     "MENU",
-     "2",
      "F4",
      "F2",
      "F2",
@@ -3108,21 +3000,10 @@ const courses = {
   "steps": [
    {
     "text": [
-     "按 AC/ON 开始本课的独立练习。",
-     "Press AC/ON to start this practice session."
+     "在主菜单按 2 进入「统计」。 看 List 1 第一格，练习数据会输入这里。",
+     "From the main menu, press 2 to open Statistics. Find the first cell of List 1."
     ],
     "keys": [
-     "AC"
-    ],
-    "auto": true
-   },
-   {
-    "text": [
-     "按 MENU → 2 进入统计。看 List 1 第一格，练习数据会输入这里。",
-     "Press MENU → 2 for Statistics. Find the first cell of List 1."
-    ],
-    "keys": [
-     "MENU",
      "2"
     ],
     "auto": true
@@ -3206,6 +3087,267 @@ const courses = {
    "预测值 4 分，残差 +1 分。该点比拟合直线高 1 分，在残差图上是 (3,1)。r² 表示线性模型解释了样本得分变异的 81%。",
    "Prediction: 4 points. Residual: +1. The point sits 1 above the fitted line and appears at (3,1) on the residual plot. The model explains 81% of the sample variation in score."
   ]
+ },
+ "graphPlot": {
+  "title": [
+   "输入函数并绘图",
+   "Enter a function and draw its graph"
+  ],
+  "question": [
+   "用弧度画出 y = sin(x)。哪个键保存函数，哪个键绘图？",
+   "Graph y = sin(x) in radians. Which key stores the function and which draws it?"
+  ],
+  "steps": [
+   {
+    "text": [
+     "在主菜单按 5 进入「图形」。",
+     "From the main menu, press 5 to open Graph."
+    ],
+    "keys": [
+     "5"
+    ],
+    "auto": true
+   },
+   {
+    "text": [
+     "练习已设为弧度 Rad。在空白 Y1 行按 sin，再按 X,θ,T 输入 x。",
+     "This practice uses radians (Rad). In the empty Y1 row, press sin, then X,θ,T to enter x."
+    ],
+    "keys": [
+     "SIN",
+     "XVAR"
+    ],
+    "auto": true
+   },
+   {
+    "text": [
+     "按 EXE 保存 Y1。光标移到 Y2，刚才的函数仍在上一行。",
+     "Press EXE to store Y1. The cursor moves to Y2 and your function stays on the row above."
+    ],
+    "keys": [
+     "EXE"
+    ],
+    "auto": true
+   },
+   {
+    "text": [
+     "按 F6「绘图」，观察穿过原点的正弦曲线。",
+     "Press F6 (DRAW) to see the sine curve cross the origin."
+    ],
+    "keys": [
+     "F6"
+    ],
+    "auto": true
+   }
+  ],
+  "result": [
+   "图像穿过原点，两侧都有波峰和波谷。EXE 保存表达式，F6 绘图。",
+   "The curve passes through the origin and has peaks and valleys on both sides. EXE stores the expression and F6 draws it."
+  ]
+ },
+ "graphValue": {
+  "title": [
+   "已知 x，查图上的 y 值",
+   "Find y on a graph at a given x"
+  ],
+  "question": [
+   "已知 y = sin(x)，用图像查 x = 3 时的 y 值。",
+   "Use the graph of y = sin(x) to find y when x = 3."
+  ],
+  "steps": [
+   {
+    "text": [
+     "在主菜单按 5 进入「图形」。",
+     "From the main menu, press 5 to open Graph."
+    ],
+    "keys": [
+     "5"
+    ],
+    "auto": true
+   },
+   {
+    "text": [
+     "按 F6「绘图」，观察穿过原点的正弦曲线。",
+     "Press F6 (DRAW) to see the sine curve cross the origin."
+    ],
+    "keys": [
+     "F6"
+    ],
+    "auto": true
+   },
+   {
+    "keycapOnly": [0],
+    "text": [
+     "按 F1「追踪」。十字光标落在曲线上，屏幕底部显示当前点的 X 和 Y。",
+     "Press F1 (Trace). The crosshair marks a point and its X and Y values appear at the bottom."
+    ],
+    "keys": [
+     "F1"
+    ],
+    "auto": true
+   },
+   {
+    "text": [
+     "按 X,θ,T 打开「输入 X 值」，输入 3，按 EXE 跳到这个点。",
+     "Press X,θ,T to open the X-value prompt. Enter 3 and press EXE to jump to that point."
+    ],
+    "keys": [
+     "XVAR",
+     "3",
+     "EXE"
+    ],
+    "auto": true
+   }
+  ],
+  "result": [
+   "底部显示 X = 3、Y ≈ 0.14112。换一个 x 也可以用同样的方法查值。",
+   "The bottom line shows X = 3 and Y ≈ 0.14112. Use the same steps for another x."
+  ],
+  "stateFile": "tutorial-sine.bin"
+ },
+ "graphExtrema": {
+  "title": [
+   "切换并读取图上的极大值和极小值",
+   "Use the arrow keys to find different local maxima and minima"
+  ],
+  "question": [
+   "找出当前视窗中正弦曲线的两个波峰和两个波谷。",
+   "Find both peaks and both valleys of the sine curve in the current viewing window."
+  ],
+  "steps": [
+   {
+    "text": [
+     "在主菜单按 5 进入「图形」。",
+     "From the main menu, press 5 to open Graph."
+    ],
+    "keys": [
+     "5"
+    ],
+    "auto": true
+   },
+   {
+    "text": [
+     "按 F6「绘图」，观察穿过原点的正弦曲线。",
+     "Press F6 (DRAW) to see the sine curve cross the origin."
+    ],
+    "keys": [
+     "F6"
+    ],
+    "auto": true
+   },
+   {
+    "keycapOnly": [0],
+    "text": [
+     "按 F5 打开图形求解，再按 F2「极大值」。读左边波峰的坐标。",
+     "Press F5 (G-Solv), then F2 (MAX). Read the coordinates of the left peak."
+    ],
+    "keys": [
+     "F5",
+     "F2"
+    ],
+    "auto": true
+   },
+   {
+    "text": [
+     "按 → 跳到右边波峰。比较底部的 X 和 Y，再按 ← 回到左边波峰。",
+     "Press → for the next peak. Compare X and Y, then press ← to return to the first peak."
+    ],
+    "keys": [
+     "ArrowRight",
+     "ArrowLeft"
+    ],
+    "auto": true
+   },
+   {
+    "keycapOnly": [0],
+    "text": [
+     "按 F5 再次打开图形求解，按 F3「极小值」。这次光标落在波谷。",
+     "Press F5 to reopen G-Solv, then F3 (MIN). The crosshair now marks a valley."
+    ],
+    "keys": [
+     "F5",
+     "F3"
+    ],
+    "auto": true
+   },
+   {
+    "text": [
+     "按 → 查看右边波谷的坐标，再按 ← 返回左边波谷。",
+     "Press → to read the right valley, then ← to return to the left valley."
+    ],
+    "keys": [
+     "ArrowRight",
+     "ArrowLeft"
+    ],
+    "auto": true
+   }
+  ],
+  "result": [
+   "波峰 x ≈ −4.7124、1.5708，y = 1；波谷 x ≈ −1.5708、4.7124，y = −1。",
+   "Peaks have y = 1 at x ≈ −4.7124 and 1.5708. Valleys have y = −1 at x ≈ −1.5708 and 4.7124."
+  ],
+  "stateFile": "tutorial-sine.bin"
+ },
+ "graphIntersection": {
+  "title": [
+   "求两条曲线的交点",
+   "Find the intersection of two graphs"
+  ],
+  "question": [
+   "找出 y = sin(x) 和 y = ln(x) 在当前视窗里的交点。",
+   "Find the intersection of y = sin(x) and y = ln(x) in the current viewing window."
+  ],
+  "steps": [
+   {
+    "text": [
+     "在主菜单按 5 进入「图形」。",
+     "From the main menu, press 5 to open Graph."
+    ],
+    "keys": [
+     "5"
+    ],
+    "auto": true
+   },
+   {
+    "text": [
+     "Y1 已有 sin(x)，光标在空白的 Y2 行。按 ln、X,θ,T，再按 EXE 保存第二条函数。",
+     "Y1 already contains sin(x). In the empty Y2 row, press ln, X,θ,T, then EXE to store the second function."
+    ],
+    "keys": [
+     "LN",
+     "XVAR",
+     "EXE"
+    ],
+    "auto": true
+   },
+   {
+    "text": [
+     "按 F6「绘图」，确认正弦曲线和对数曲线都出现在屏幕上。",
+     "Press F6 (DRAW). Look for both the sine curve and the logarithmic curve."
+    ],
+    "keys": [
+     "F6"
+    ],
+    "auto": true
+   },
+   {
+    "keycapOnly": [0],
+    "text": [
+     "按 F5 打开图形求解，看底栏第 5 格变成「交点」，再按一次 F5。",
+     "Press F5 (G-Solv). The fifth label changes to Intersection. Press F5 again."
+    ],
+    "keys": [
+     "F5",
+     "F5"
+    ],
+    "auto": true
+   }
+  ],
+  "result": [
+   "交点约为 (2.21911, 0.79710)。底部的 X 和 Y 是两条曲线共有的点的坐标。",
+   "The intersection is approximately (2.21911, 0.79710). X and Y are the coordinates shared by both curves."
+  ],
+  "stateFile": "tutorial-sine.bin"
  }
 };
 const units = [
@@ -3286,10 +3428,34 @@ const ctx=screen.getContext('2d');
 const marker=document.createElement("span");marker.className="lesson-slot";marker.hidden=true;document.querySelector(".screen-frame").append(marker);
 // Native fx-CG50 framebuffer, including its margins around the six soft keys.
 const lcdImage=marker.parentElement.querySelector('img.lcd');
+let menuSlots=0;
+function readMenuSlots(pixels,width,height){
+ if(width!==396||height!==224)return 0;
+ // Both filled tabs and outlined tabs have dark top and bottom edges.
+ const dark=(x,y)=>{
+  const i=4*(y*width+x);
+  return pixels[i]<96&&pixels[i+1]<96&&pixels[i+2]<96;
+ };
+ let slots=0;
+ for(let slot=0;slot<6;slot++){
+  const left=7+64*slot;
+  if(![8,22,40,52].every(x=>dark(left+x,194)&&dark(left+x,213)))continue;
+  // Require a glyph inside the tab, including inverted text or a submenu arrow.
+  const background=dark(left+4,201);
+  let ink=0;
+  for(let y=197;y<=210&&ink<4;y++)
+   for(let x=5;x<57;x++)if(dark(left+x,y)!==background)ink++;
+  if(ink>=4)slots|=1<<slot;
+ }
+ return slots;
+}
 function placeSlot(){
  const slot=Number(currentKey()?.match(/^F([1-6])$/)?.[1]);
+ marker.hidden=card.hidden||!ready||failed||!slot||!(menuSlots & (1<<(slot-1)))||
+  section.steps[index]?.keycapOnly?.includes(keyIndex);
+ if(marker.hidden)return;
  const lcd=lcdImage.getBoundingClientRect();
- marker.hidden=card.hidden||!ready||failed||!slot||!lcd.width||!lcd.height;
+ marker.hidden=!lcd.width||!lcd.height;
  if(marker.hidden)return;
  const frame=marker.parentElement.getBoundingClientRect();
  const scale=Math.min(lcd.width/396,lcd.height/224);
@@ -3653,8 +3819,8 @@ function close(){
 async function start(){
  resetPosition();
  if(!heartSheet.src)heartSheet.src="./guide-heart.png";
- worker?.terminate();card.setAttribute("aria-busy","false");card.hidden=false;index=-1;keyIndex=0;free=false;showQuestion=false;inputQueue.length=0;ready=false;busy=false;failed=false;
- screen.width=384;screen.height=216;ctx.fillStyle='#18201e';ctx.fillRect(0,0,384,216);window.CG50PracticeFrame(screen);render();
+ worker?.terminate();card.setAttribute("aria-busy","false");card.hidden=false;index=section===courses.basics?-1:0;keyIndex=0;free=false;showQuestion=false;inputQueue.length=0;ready=false;busy=false;failed=false;
+ menuSlots=0;screen.width=384;screen.height=216;ctx.fillStyle='#18201e';ctx.fillRect(0,0,384,216);window.CG50PracticeFrame(screen);render();
  const session=new Worker('./worker.js');worker=session;
  function fault(){if(worker===session){failed=true;busy=false;inputQueue.length=0;render()}}
  session.onerror=fault;
@@ -3662,9 +3828,13 @@ async function start(){
   if(worker!==session)return;
   if(m.error||m.type==='fault'){fault();return}
   if(m.type==='frame'){
-   if(index<0 || (index===0 && keyIndex===0 && !free))return;
+   if(section===courses.basics && (index<0 || (index===0 && keyIndex===0 && !free)))return;
    if(screen.width!==m.width||screen.height!==m.height){screen.width=m.width;screen.height=m.height}
-   ctx.putImageData(new ImageData(new Uint8ClampedArray(m.pixels),m.width,m.height),0,0);window.CG50PracticeFrame(screen);
+   const pixels=new Uint8ClampedArray(m.pixels.buffer,m.pixels.byteOffset,m.pixels.byteLength);
+   ctx.putImageData(new ImageData(pixels,m.width,m.height),0,0);
+   window.CG50PracticeFrame(screen);
+   const slots=readMenuSlots(pixels,m.width,m.height);
+   if(slots!==menuSlots){menuSlots=slots;placeSlot()}
   }else if(m.id==='boot'){ready=true;render()}
   else if(busy&&m.id===request){
    busy=false;card.setAttribute("aria-busy","false");
@@ -3677,7 +3847,7 @@ async function start(){
   }
  };
  try{
-  const [flash,state]=await Promise.all(['flash_full.bin','cg50_state.bin'].map(async name=>{const r=await fetch('./defaults/'+name);if(!r.ok)throw Error(r.status);return r.arrayBuffer()}));
+  const [flash,state]=await Promise.all(['./defaults/flash_full.bin',section.stateFile||'./defaults/cg50_state.bin'].map(async url=>{const r=await fetch(url);if(!r.ok)throw Error(r.status);return r.arrayBuffer()}));
   if(worker===session)session.postMessage({action:'boot',id:'boot',flash,state},[flash,state]);
  }catch{fault()}
 }
@@ -3720,7 +3890,7 @@ function column(title){
  label.textContent=title;group.append(label);columns.append(group);return group;
 }
 const calculus=column('Calculus'),statistics=column('Statistics');
-for(const id of ['derivative','integral','absolute','polar'])addCourse(calculus,id);
+for(const id of ['derivative','integral','absolute','graphPlot','graphValue','graphExtrema','graphIntersection','polar'])addCourse(calculus,id);
 units.forEach((unit,i)=>{
  const group=document.createElement('details'),summary=document.createElement('summary');
  group.name='cg50-statistics-units';

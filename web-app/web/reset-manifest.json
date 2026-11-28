@@ -1,16 +1,16 @@
 {
-  "version": "1.3.4",
-  "releaseId": "v1.3.4-public-20261119",
+  "version": "1.3.5",
+  "releaseId": "v1.3.5-public-20261128",
   "files": [
     {
       "path": "build-info.json",
       "size": 227,
-      "sha256": "7cf24747736aeb6bcc2f6349da7e519477e626a7bc3a00201626d13f0737f095"
+      "sha256": "80f89da366079dcd29a2715682ec969664da13af7dc472366e4c1331cc212c8f"
     },
     {
       "path": "calculator-front.png",
-      "size": 1759197,
-      "sha256": "24e76c41dd9c96af582c094e586100a719bde69277eef05c53a76eb4f34ea83f"
+      "size": 1690879,
+      "sha256": "1370b260aa1222ad86942e8ea49a2148c4f5f497fdb55e117ef5d6e7e5fcd7ea"
     },
     {
       "path": "cg50-brand.js",
@@ -34,8 +34,8 @@
     },
     {
       "path": "cg50-features.js",
-      "size": 7961,
-      "sha256": "89660014989bfa063db4b2f176f9e3d7a0dfaae18eb7164739724a82484071e5"
+      "size": 7917,
+      "sha256": "bbbd022d5863228e8978e8aac527e3504e1c3027c47effcbddf9323012b9fb0c"
     },
     {
       "path": "cg50-update.js",
@@ -165,12 +165,12 @@
     {
       "path": "index.html",
       "size": 43471,
-      "sha256": "b3abf5a586216dd71b208b0a1c33152c81958abe6ba2b49b8499464e97627cc7"
+      "sha256": "046184c1fa49ca8c82323eecfa7731e54ac2dd90e7afc35bafb43fa0f8638f6e"
     },
     {
       "path": "ipad-adapter.js",
-      "size": 18496,
-      "sha256": "1e58c6c979abbffc43cf58ed41846c5bc525366bd8b95e29c4685daa786efc3b"
+      "size": 18543,
+      "sha256": "00a1e9fb50be1d19ba71925e17539a832378b29e8ff86f9d11aa00abdf291390"
     },
     {
       "path": "manifest.webmanifest",
@@ -179,8 +179,8 @@
     },
     {
       "path": "sw.js",
-      "size": 13525,
-      "sha256": "71f614b02bd2fb3aa58b8ba843196d9f48c73fbbfb386012fec5421ad6b7a06f"
+      "size": 13530,
+      "sha256": "2f17df89ec1de79110dff7191b716b5be292a69165466bba2e0d8cd9758ad8c1"
     },
     {
       "path": "tutorial.css",
@@ -189,13 +189,13 @@
     },
     {
       "path": "tutorial.js",
-      "size": 100000,
-      "sha256": "4a4cfb86ee4581a29d68f53004a49ca828302f57be5a5b7f5ea62c50da77db11"
+      "size": 105805,
+      "sha256": "e4154585ded20ad8798c061a1748a847ee92ab5bde4030ff1b354f245bea1ce1"
     },
     {
       "path": "version.json",
-      "size": 322,
-      "sha256": "61d430331ce7dfa6c7cf1700f3a60b9a25548fa3832b779b5c4db99bc1558ccb"
+      "size": 278,
+      "sha256": "892d2799f1ff649957e521151fec8d7647604f484e570d61d4be14ce5dfc2476"
     },
     {
       "path": "wasm_exec.js",
@@ -204,8 +204,13 @@
     },
     {
       "path": "worker.js",
-      "size": 8361,
-      "sha256": "2cc65ef562d8a536e98900183eaa92cabf2fd01b932b141822ca563851febd94"
+      "size": 8725,
+      "sha256": "a9aa21731648dbcd8c325ded08650db6bd0716b8bc0005df57ce298c12a393b4"
+    },
+    {
+      "path": "tutorial-sine.bin",
+      "size": 149702,
+      "sha256": "c3b530e00241976fa8080910db9112415880d3f994e3c1f57abd7388af1a1204"
     }
   ]
 }
