@@ -3088,6 +3088,137 @@ const courses = {
    "Prediction: 4 points. Residual: +1. The point sits 1 above the fitted line and appears at (3,1) on the residual plot. The model explains 81% of the sample variation in score."
   ]
  },
+ "angleUnits": {
+  "title": [
+   "切换角度与弧度",
+   "Switch between degrees and radians"
+  ],
+  "question": [
+   "30° 等于多少弧度？分别用角度和弧度计算同一个角的正弦。",
+   "How many radians is 30°? Calculate the sine of the same angle in both modes."
+  ],
+  "steps": [
+   {
+    "text": [
+     "在主菜单按 1 进入「计算·矩阵」。先用 30 × π ÷ 180 把度数换成弧度。",
+     "From the main menu, press 1 for Run-Matrix. Convert 30 degrees to radians using 30 × π ÷ 180."
+    ],
+    "keys": [
+     "1"
+    ],
+    "auto": true
+   },
+   {
+    "text": [
+     "输入 30 × π ÷ 180，按 EXE 得到 π/6。输入 π 时按 SHIFT，再按 ×10ˣ。",
+     "Enter 30 × π ÷ 180 and press EXE to get π/6. To type π, press SHIFT then ×10ˣ."
+    ],
+    "keys": [
+     "3",
+     "0",
+     "*",
+     "SHIFT",
+     "EXP",
+     "/",
+     "1",
+     "8",
+     "0",
+     "EXE"
+    ],
+    "auto": true
+   },
+   {
+    "text": [
+     "按 SHIFT → MENU 打开设置。向下按六次，从第一行移到「角度」。",
+     "Press SHIFT then MENU to open SET UP. Press down six times to reach Angle."
+    ],
+    "keys": [
+     "SHIFT",
+     "MENU",
+     "ArrowDown",
+     "ArrowDown",
+     "ArrowDown",
+     "ArrowDown",
+     "ArrowDown",
+     "ArrowDown"
+    ],
+    "auto": true
+   },
+   {
+    "text": [
+     "按 F1「度」选择 Deg，再按 EXIT。检查屏幕顶栏是否显示 Deg。",
+     "Press F1 (Deg), then EXIT. Check that the status bar shows Deg."
+    ],
+    "keys": [
+     "F1",
+     "EXIT"
+    ],
+    "auto": true
+   },
+   {
+    "text": [
+     "输入 sin 30，按 EXE。此时 30 表示 30°，结果是 1/2。",
+     "Enter sin 30 and press EXE. In Deg mode, 30 means 30°, giving 1/2."
+    ],
+    "keys": [
+     "SIN",
+     "3",
+     "0",
+     "EXE"
+    ],
+    "auto": true
+   },
+   {
+    "text": [
+     "再次按 SHIFT → MENU 打开设置，向下按六次到「角度」。",
+     "Open SET UP again with SHIFT then MENU. Press down six times to reach Angle."
+    ],
+    "keys": [
+     "SHIFT",
+     "MENU",
+     "ArrowDown",
+     "ArrowDown",
+     "ArrowDown",
+     "ArrowDown",
+     "ArrowDown",
+     "ArrowDown"
+    ],
+    "auto": true
+   },
+   {
+    "text": [
+     "按 F2「弧度」选择 Rad，再按 EXIT。检查顶栏是否显示 Rad。",
+     "Press F2 (Rad), then EXIT. Check that the status bar shows Rad."
+    ],
+    "keys": [
+     "F2",
+     "EXIT"
+    ],
+    "auto": true
+   },
+   {
+    "text": [
+     "输入 sin(π ÷ 6)，按 EXE。用括号把 π ÷ 6 整体放进 sin。",
+     "Enter sin(π ÷ 6) and press EXE. Put the whole quotient inside the parentheses."
+    ],
+    "keys": [
+     "SIN",
+     "(",
+     "SHIFT",
+     "EXP",
+     "/",
+     "6",
+     ")",
+     "EXE"
+    ],
+    "auto": true
+   }
+  ],
+  "result": [
+   "两次都得到 1/2，因为 30° = π/6 弧度。度数乘 π/180 得弧度，弧度乘 180/π 得度数。",
+   "Both results are 1/2 because 30° = π/6 radians. Multiply degrees by π/180 for radians, or radians by 180/π for degrees."
+  ]
+ },
  "graphPlot": {
   "title": [
    "输入函数并绘图",
@@ -3890,7 +4021,7 @@ function column(title){
  label.textContent=title;group.append(label);columns.append(group);return group;
 }
 const calculus=column('Calculus'),statistics=column('Statistics');
-for(const id of ['derivative','integral','absolute','graphPlot','graphValue','graphExtrema','graphIntersection','polar'])addCourse(calculus,id);
+for(const id of ['derivative','integral','absolute','angleUnits','graphPlot','graphValue','graphExtrema','graphIntersection','polar'])addCourse(calculus,id);
 units.forEach((unit,i)=>{
  const group=document.createElement('details'),summary=document.createElement('summary');
  group.name='cg50-statistics-units';
