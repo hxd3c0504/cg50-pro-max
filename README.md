@@ -2,7 +2,7 @@
 
 **在浏览器里使用熟悉的图形计算器。**
 
-[立即使用网页版](https://cg50promax.up.railway.app) · [使用说明](docs/USAGE.md) · [本地运行](web-app/README.md) · [问题反馈](https://github.com/hxd3c0504/cg50-pro-max/issues) · [免责声明](docs/DISCLAIMER.md)
+[立即使用网页版](https://cg50promax.com) · [使用说明](docs/USAGE.md) · [本地运行](web-app/README.md) · [问题反馈](https://github.com/hxd3c0504/cg50-pro-max/issues) · [免责声明](docs/DISCLAIMER.md)
 
 CG50 Pro Max 是围绕 fx-CG50 使用体验开发的独立网页版项目。它把计算器机身按键、实时屏幕和放大的显示区域放在同一个页面，支持触控和电脑键盘，方便在电脑或平板上练习、演示和使用计算器。
 
@@ -10,7 +10,7 @@ CG50 Pro Max 是围绕 fx-CG50 使用体验开发的独立网页版项目。它�
 
 ## 在线使用
 
-**使用网站：[https://cg50promax.up.railway.app](https://cg50promax.up.railway.app)**
+**使用网站：[https://cg50promax.com](https://cg50promax.com)**
 
 日常使用直接打开网站即可，不需要下载源码或配置开发环境。计算器在浏览器 Worker 中运行；进度保存在当前设备、当前浏览器的本地存储中。换设备、换浏览器或清除网站数据后，不会自动带上原来的进度，请提前导出备份。
 
